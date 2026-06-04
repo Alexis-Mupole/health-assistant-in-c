@@ -1,0 +1,18 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.res
+health_assistant_res.o
+
+# User-generated runtime files
+health_assistant.ini
+health_assistant.log
+
+# IDE / editor
+.vs/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
